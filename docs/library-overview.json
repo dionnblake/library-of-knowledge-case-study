@@ -1,0 +1,18 @@
+{
+  "mode": "ISOLATED_ORIGINAL_SYNTHETIC_DOCUMENTS",
+  "ingest": {
+    "discovered": 2,
+    "candidates": 2,
+    "indexed": 2,
+    "skipped": 0,
+    "failed": 0,
+    "needsOcr": 0,
+    "hashed": 2,
+    "hashReused": 0,
+    "relocated": 0
+  },
+  "query": "What should I do when a password reset link expires?",
+  "status": "search-only",
+  "modelStatus": "unavailable",
+  "networkRequests": 0
+}
