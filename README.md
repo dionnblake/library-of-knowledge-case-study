@@ -2,6 +2,10 @@
 
 **Private document search and evidence retrieval.**
 
+[![Library of Knowledge: animated visual walkthrough](assets/demo.gif)](docs/WALKTHROUGH.md)
+
+*15-second looping slideshow of the existing public images. Original synthetic documents | Recorded retrieval reports | Not an app UI recording.*
+
 Researchers need to find the passage behind an answer, especially when a model is unavailable or the available evidence does not answer the question. This local system organizes document ingestion, lexical retrieval, source provenance and explicit review. The implementation and private document corpus remain private.
 
 ![Library of Knowledge: library overview](assets/library-overview.png)
