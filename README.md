@@ -4,7 +4,7 @@
 
 ![Library of Knowledge: Search and Citations screen](assets/search-citations.png)
 
-*Actual app screen. Search and Citations over a local library of 7,535 books and 2,460,680 passages, with page-level citation provenance.*
+*Actual app screen. Search and Citations with page-level citation provenance.*
 
 [![Library of Knowledge: animated visual walkthrough](assets/demo.gif)](docs/WALKTHROUGH.md)
 
